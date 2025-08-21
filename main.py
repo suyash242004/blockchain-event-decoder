@@ -56,10 +56,11 @@ class BlockchainEventDecoder:
             "dex": [],
             "system": [],
             "token": [],
+            "bridge": [],
             "unknown": []
         }
         
-        protocol_counts = {"lending": set(), "dex": set(), "system": set(), "token": set()}
+        protocol_counts = {"lending": set(), "dex": set(), "system": set(), "token": set(),"bridge": set()}
         event_distribution = {}
         decoded_count = 0
         
@@ -111,6 +112,7 @@ class BlockchainEventDecoder:
             "dex": list(protocol_counts["dex"]),
             "system": list(protocol_counts["system"]),
             "token": list(protocol_counts["token"]),
+            "bridge": list(protocol_counts["bridge"]),
             "unknown": len(results['unknown'])
         }
         self.stats.event_type_distribution = event_distribution

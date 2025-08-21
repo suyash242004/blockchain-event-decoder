@@ -1,0 +1,74 @@
+2025-08-21 15:43:21,642 - src.utils - INFO - Logging initialized at INFO level
+2025-08-21 15:43:21,642 - src.utils - INFO - Loading sample data...
+2025-08-21 15:43:21,642 - src.utils - INFO - Loaded JSON data from data\sample.json
+2025-08-21 15:43:21,642 - src.event_signatures - INFO - Built signature database with 15 event signatures
+2025-08-21 15:43:21,642 - src.utils - INFO - Starting event decoding...
+2025-08-21 15:43:21,642 - src.utils - INFO - Processing 43 logs for wallet 0xBF0eCCD64bB1b5Ff949f55467E5BBE4376587c23
+2025-08-21 15:43:21,642 - src.utils - ERROR - Error processing log 479: 'bridge'
+2025-08-21 15:43:21,642 - src.utils - ERROR - Error processing log 106: 'bridge'
+2025-08-21 15:43:21,642 - src.utils - INFO - Processing completed in 0.00s
+2025-08-21 15:43:21,642 - src.utils - INFO - Decoded 41/43 events
+2025-08-21 15:43:21,647 - src.output_generator - INFO - Generated structured output
+2025-08-21 15:43:21,650 - src.utils - INFO - Results saved to output\decoded_events.json
+2025-08-21 15:50:54,154 - src.utils - INFO - Logging initialized at INFO level
+2025-08-21 15:50:54,156 - src.utils - INFO - Loading sample data...
+2025-08-21 15:50:54,157 - src.utils - INFO - Loaded JSON data from data\sample.json
+2025-08-21 15:50:54,157 - src.event_signatures - INFO - Built signature database with 15 event signatures
+2025-08-21 15:50:54,157 - src.utils - INFO - Starting event decoding...
+2025-08-21 15:50:54,158 - src.utils - INFO - Processing 43 logs for wallet 0xBF0eCCD64bB1b5Ff949f55467E5BBE4376587c23
+2025-08-21 15:50:54,158 - src.utils - ERROR - Error processing log 479: 'bridge'
+2025-08-21 15:50:54,158 - src.utils - ERROR - Error processing log 106: 'bridge'
+2025-08-21 15:50:54,158 - src.utils - INFO - Processing completed in 0.00s
+2025-08-21 15:50:54,158 - src.utils - INFO - Decoded 41/43 events
+2025-08-21 15:50:54,158 - src.output_generator - INFO - Generated structured output
+2025-08-21 15:50:54,166 - src.utils - INFO - Results saved to output\decoded_events.json
+2025-08-21 16:06:17,728 - src.utils - INFO - Logging initialized at INFO level
+2025-08-21 16:06:17,728 - src.utils - INFO - Loading sample data...
+2025-08-21 16:06:17,730 - src.utils - INFO - Loaded JSON data from data\sample.json
+2025-08-21 16:06:17,732 - src.event_signatures - INFO - Built signature database with 15 event signatures
+2025-08-21 16:06:17,732 - src.utils - INFO - Starting event decoding...
+2025-08-21 16:06:17,732 - src.utils - INFO - Processing 43 logs for wallet 0xBF0eCCD64bB1b5Ff949f55467E5BBE4376587c23
+2025-08-21 16:06:17,733 - src.utils - INFO - Processing completed in 0.00s
+2025-08-21 16:06:17,734 - src.utils - INFO - Decoded 43/43 events
+2025-08-21 16:06:17,734 - src.output_generator - INFO - Generated structured output
+2025-08-21 16:06:17,741 - src.utils - INFO - Results saved to output\decoded_events.json
+2025-08-21 16:06:41,828 - src.utils - INFO - Logging initialized at INFO level
+2025-08-21 16:06:41,829 - src.utils - INFO - Loading sample data...
+2025-08-21 16:06:41,830 - src.utils - INFO - Loaded JSON data from data\sample.json
+2025-08-21 16:06:41,831 - src.event_signatures - INFO - Built signature database with 15 event signatures
+2025-08-21 16:06:41,831 - src.utils - INFO - Starting event decoding...
+2025-08-21 16:06:41,831 - src.utils - INFO - Processing 43 logs for wallet 0xBF0eCCD64bB1b5Ff949f55467E5BBE4376587c23
+2025-08-21 16:06:41,833 - src.utils - INFO - Processing completed in 0.00s
+2025-08-21 16:06:41,833 - src.utils - INFO - Decoded 43/43 events
+2025-08-21 16:06:41,833 - src.output_generator - INFO - Generated structured output
+2025-08-21 16:06:41,837 - src.utils - INFO - Results saved to output\decoded_events.json
+2025-08-21 16:08:09,165 - src.utils - INFO - Logging initialized at INFO level
+2025-08-21 16:08:09,165 - src.utils - INFO - Loading sample data...
+2025-08-21 16:08:09,165 - src.utils - INFO - Loaded JSON data from data\sample.json
+2025-08-21 16:08:09,176 - src.event_signatures - INFO - Built signature database with 15 event signatures
+2025-08-21 16:08:09,176 - src.utils - INFO - Starting event decoding...
+2025-08-21 16:08:09,176 - src.utils - INFO - Processing 43 logs for wallet 0xBF0eCCD64bB1b5Ff949f55467E5BBE4376587c23
+2025-08-21 16:08:09,176 - src.utils - INFO - Processing completed in 0.00s
+2025-08-21 16:08:09,176 - src.utils - INFO - Decoded 43/43 events
+2025-08-21 16:08:09,176 - src.output_generator - INFO - Generated structured output
+2025-08-21 16:08:09,182 - src.utils - INFO - Results saved to output\decoded_events.json
+2025-08-21 16:08:28,557 - src.utils - INFO - Logging initialized at INFO level
+2025-08-21 16:08:28,557 - src.utils - INFO - Loading sample data...
+2025-08-21 16:08:28,557 - src.utils - INFO - Loaded JSON data from data\sample.json
+2025-08-21 16:08:28,567 - src.event_signatures - INFO - Built signature database with 15 event signatures
+2025-08-21 16:08:28,567 - src.utils - INFO - Starting event decoding...
+2025-08-21 16:08:28,567 - src.utils - INFO - Processing 43 logs for wallet 0xBF0eCCD64bB1b5Ff949f55467E5BBE4376587c23
+2025-08-21 16:08:28,568 - src.utils - INFO - Processing completed in 0.00s
+2025-08-21 16:08:28,568 - src.utils - INFO - Decoded 43/43 events
+2025-08-21 16:08:28,568 - src.output_generator - INFO - Generated structured output
+2025-08-21 16:08:28,573 - src.utils - INFO - Results saved to output\decoded_events.json
+2025-08-21 16:08:45,027 - src.utils - INFO - Logging initialized at INFO level
+2025-08-21 16:08:45,027 - src.utils - INFO - Loading sample data...
+2025-08-21 16:08:45,027 - src.utils - INFO - Loaded JSON data from data\sample.json
+2025-08-21 16:08:45,027 - src.event_signatures - INFO - Built signature database with 15 event signatures
+2025-08-21 16:08:45,027 - src.utils - INFO - Starting event decoding...
+2025-08-21 16:08:45,032 - src.utils - INFO - Processing 43 logs for wallet 0xBF0eCCD64bB1b5Ff949f55467E5BBE4376587c23
+2025-08-21 16:08:45,033 - src.utils - INFO - Processing completed in 0.00s
+2025-08-21 16:08:45,033 - src.utils - INFO - Decoded 43/43 events
+2025-08-21 16:08:45,034 - src.output_generator - INFO - Generated structured output
+2025-08-21 16:08:45,040 - src.utils - INFO - Results saved to output\decoded_events.json
