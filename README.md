@@ -14,25 +14,27 @@ A comprehensive solution for decoding DeFi protocol events from raw blockchain t
 ## Architecture
 
 ```
-src/
+Project Structure
+-----------------
+
+blockchain-event-decoder/
 ├── main.py                 # Main application entry point
-├── protocol_identifier.py  # Protocol identification logic
-├── event_decoder.py        # Event decoding engine
-├── event_signatures.py     # Event signature registry
-├── output_generator.py     # Output formatting and analytics
-└── utils.py                # Utility functions
+├── src/
+│   ├── protocol_identifier.py  # Protocol identification logic
+│   ├── event_decoder.py        # Event decoding engine
+│   ├── event_signatures.py     # Event signature registry
+│   ├── output_generator.py     # Output formatting and analytics
+│   └── utils.py                # Utility functions
+├── data/
+│   └── sample.json             # Sample transaction logs
+├── output/
+│   └── decoded_events.json     # Generated decoded output
+├── logs/
+│   └── decoder.log             # Application logs
+├── tests/
+│   └── test_*.py               # Unit tests
+└── README.md                   # Project documentation
 
-data/
-└── sample.json            # Sample transaction logs
-
-output/
-└── decoded_events.json    # Generated output
-
-logs/
-└── decoder.log           # Application logs
-
-tests/
-└── test_*.py             # Unit tests
 ```
 
 ## Installation
